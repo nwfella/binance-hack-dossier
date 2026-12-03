@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "source": "Cointelegraph",
+   "title": "Frozen USD1 from Binance hack returned to exchange",
+   "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "desc": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
+   "date": "2026-12-02T17:41:57+00:00",
+   "first_seen": "2026-12-03T18:46:36.971914+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+   "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+   "desc": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
+   "date": "2026-12-02T17:36:03+00:00",
+   "first_seen": "2026-12-03T18:46:36.971914+00:00"
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+   "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+   "desc": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
+   "date": "2026-12-02T16:54:36+00:00",
+   "first_seen": "2026-12-03T18:46:36.971914+00:00"
+  },
+  {
    "source": "CoinDesk",
    "title": "Trump-linked USD1\u2019s administrator moves $28 million out of Binance hacker\u2019s wallet",
    "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
@@ -2258,6 +2282,6 @@
   }
  ],
  "first_run": null,
- "runs": 269,
- "last_run": "2026-12-02T16:45:40.166681+00:00"
+ "runs": 270,
+ "last_run": "2026-12-03T18:46:36.971914+00:00"
 }
